@@ -17,7 +17,9 @@ https://barionleg.github.io/ebraille/
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/a6c9ce47-c834-421b-8f64-04a60476873a" />
 
 
+https://barionleg.github.io/ebraille/published/index.html
 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/131d5457-b4a7-4f55-80e8-48e7f647c4b5" />
 
 
 
